@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "astra-client",
+  "version": "${version}",
+  "name": "Astra Client",
+  "description": "A polished Fabric utility client foundation for Minecraft 1.21.10.",
+  "authors": [
+    "Astra"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/astra-client/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.astraclient.AstraClient"
+    ]
+  },
+  "mixins": [
+    "astra-client.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.10",
+    "java": ">=21"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.astraclient.mixin",
+  "refmap": "client-astra-client-refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TitleScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

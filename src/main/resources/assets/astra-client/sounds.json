@@ -1,0 +1,30 @@
+{
+  "radio.track_00": {
+    "category": "master",
+    "sounds": ["astra-client:music/astra_track_00"]
+  },
+  "radio.track_01": {
+    "category": "master",
+    "sounds": ["astra-client:music/astra_track_01"]
+  },
+  "radio.track_02": {
+    "category": "master",
+    "sounds": ["astra-client:music/astra_track_02"]
+  },
+  "radio.track_03": {
+    "category": "master",
+    "sounds": ["astra-client:music/astra_track_03"]
+  },
+  "radio.track_04": {
+    "category": "master",
+    "sounds": ["astra-client:music/astra_track_04"]
+  },
+  "radio.track_05": {
+    "category": "master",
+    "sounds": ["astra-client:music/astra_track_05"]
+  },
+  "radio.track_06": {
+    "category": "master",
+    "sounds": ["astra-client:music/slugslimeremix"]
+  }
+}

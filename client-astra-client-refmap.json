@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "com/astraclient/mixin/TitleScreenMixin": {
+      "init": "method_25426"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/astraclient/mixin/TitleScreenMixin": {
+        "init": "method_25426"
+      }
+    }
+  }
+}
